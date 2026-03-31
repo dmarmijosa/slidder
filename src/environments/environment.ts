@@ -3,7 +3,9 @@
 // The list of file replacements can be found in `angular.json`.
 
 export const environment = {
-  production: false
+  production: false,
+  base_url: 'https://newsapi.org/v2/',
+  api_key: '6a6a8f12c4324b5988eff01ee98c5ee2',
 };
 
 /*
